@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mapa colaborativo - Deporte Conecta</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <style>
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background: rgba(255, 255, 255, 0.15);
+      color: white;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .add-btn {
+      background-color: white;
+      color: #3498db;
+      padding: 8px 16px;
+      border-radius: 20px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .add-btn:hover {
+      background-color: #27ae60;
+      color: white;
+      transform: scale(1.05);
+    }
+    .map-container {
+      height: calc(100vh - 60px);
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <a href="menu.html" style="color:white;text-decoration:none;">← Menú</a>
+    <h2>Mapa colaborativo</h2>
+    <button class="add-btn" onclick="showForm()">+ Añadir ubicación</button>
+  </div>
+
+  <div id="map" class="map-container"></div>
+
+  <!-- Reusa el formulario emergente del mapa -->
+  <div class="overlay" id="overlay">
+    <div class="form-container">
+      <h3>Registrar nueva ubicación</h3>
+      <label>Nombre del lugar:</label>
+      <input type="text" id="name" placeholder="Ej. Cancha Los Pinos">
+      <label>Deporte principal:</label>
+      <select id="sport">
+        <option value="fútbol">Fútbol</option>
+        <option value="baloncesto">Baloncesto</option>
+        <option value="voleibol">Voleibol</option>
+        <option value="ciclismo">Ciclismo</option>
+        <option value="patinaje">Patinaje</option>
+        <option value="atletismo">Atletismo</option>
+      </select>
+      <label>Horario disponible:</label>
+      <input type="text" id="hours" placeholder="Ej. 08:00 - 18:00">
+      <div class="form-buttons">
+        <button class="cancel-btn" onclick="hideForm()">Cancelar</button>
+        <button class="save-btn" onclick="saveLocation()">Guardar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="js/map.js"></script>
+</body>
+</html>

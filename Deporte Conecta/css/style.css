@@ -1,0 +1,118 @@
+/* === Catálogo con mismo estilo del index === */
+body {
+  background: linear-gradient(to bottom right, #2ecc71, #3498db);
+  color: white;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.header-small {
+  text-align: center;
+  padding: 20px 0;
+  font-size: 20px;
+  color: white;
+}
+
+.header-small a.back {
+  position: absolute;
+  left: 20px;
+  top: 25px;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 30px;
+  margin-bottom: 50px;
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: white;
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.card p {
+  font-size: 14px;
+  font-weight: 300;
+  color: #eaeaea;
+  margin-bottom: 20px;
+}
+
+.button {
+  background-color: white;
+  color: #2ecc71;
+  border: none;
+  padding: 12px 35px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.button:hover {
+  background-color: #27ae60;
+  color: white;
+  transform: scale(1.05);
+}
+
+footer {
+  text-align: center;
+  font-size: 12px;
+  opacity: 0.8;
+  padding: 10px;
+  color: white;
+}
+/* === Menú principal === */
+.menu-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 30px;
+  margin-bottom: 50px;
+}
+
+.menu-card {
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.menu-card:hover {
+  transform: scale(1.05);
+}
+
+.menu-card h3 {
+  margin-bottom: 10px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.menu-card p {
+  font-size: 14px;
+  font-weight: 300;
+  margin-bottom: 20px;
+  color: #eaeaea;
+}
